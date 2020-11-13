@@ -1,0 +1,1 @@
+Welcome to the SANH_BGCsetup wiki! This wiki will detail the steps needed to set up the biogeochemistry components for ERSEM that will enable you to run the full experiment for the SANH configuration. The set up of NEMO and the physics components can be found here <LINK>
